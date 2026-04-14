@@ -11,8 +11,8 @@ import { TodosModule } from './todos/todos.module';
       host: 'localhost',
       port: 5432,
       username: 'postgres',
-      password: 123456,
-      database: 'todo_db',
+      password: '123456',
+      database: 'luoshu_er',
       entities: [__dirname + '/**/*.entity{.ts,.js}'],
       synchronize: true, // 开发时自动建表，生产关闭
     }),
