@@ -1,0 +1,12 @@
+{
+  "name": "fullstack-app",
+  "scripts": {
+    "dev:be": "cd backend && npm run start:dev",
+    "dev:fe": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run dev:be\" \"npm run dev:fe\"",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
